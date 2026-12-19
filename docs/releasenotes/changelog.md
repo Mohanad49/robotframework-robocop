@@ -1,5 +1,12 @@
 # Release notes
 
+## [9.6.0](https://github.com/MarketSquare/robotframework-robocop/compare/v9.5.1...v9.6.0) (2026-12-19)
+
+
+### Features
+
+* add overridden-iterator rule ([#2011](https://github.com/MarketSquare/robotframework-robocop/issues/2011)) ([7c58d80](https://github.com/MarketSquare/robotframework-robocop/commit/7c58d80807f4401d47e183b3cd72726d29202841))
+
 ## [9.5.1](https://github.com/MarketSquare/robotframework-robocop/compare/v9.5.0...v9.5.1) (2026-12-09)
 
 
